@@ -1,20 +1,6 @@
 <div align="center" width="50">
 
-```
-<h1>👋 Hello, I'm Ahmed Ali!</h1>
-
-<h3>💻 Welcome to my GitHub Profile.</h3>
-
-<p>
-I'm a Front-End Developer who loves building modern, responsive, and user-friendly websites.
-</p>
-
-<p>
-I enjoy turning creative ideas into beautiful web experiences using HTML, CSS, and JavaScript.
-</p>
-
-<h3>❤️ Thanks for visiting my profile!</h3>
-```
+hfdvfujxncmklsackx 
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" href="https://github.com/sp-xd" alt="Workspace"  width="40%"/><br> 
 
 
